@@ -1,4 +1,4 @@
-PDEL Specification
+[PDEL Specification](https://github.com/JGranada/PDEL/wiki)
 
 What is PDEL
 Beginning and Foundation
