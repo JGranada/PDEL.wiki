@@ -2,7 +2,7 @@ PDEL Specification
 
 What is PDEL
 Beginning and Foundation
-* Motivation of PDEL
+* [https://github.com/JGranada/PDEL/wiki/PDEL-Motivation](Motivation of PDEL)
 * PDEL and Reliability, Availability and Maintainability  
 
 High Level of PDEL
