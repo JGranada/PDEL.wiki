@@ -12,7 +12,7 @@ _*[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)*_ main goal is hel
 
 The initial focus for [PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel) has been defined to provide resources to support _*[Performance Forecasting](https://github.com/JGranada/PDEL/wiki/Glossary#performance-forecasting)*_ of _*[Engineered System](https://github.com/JGranada/PDEL/wiki/Glossary#engineered-system)*_ in relation to their Reliability, Availability, Maintainability, Capacity and Safety _*[Analysis Domains](https://github.com/JGranada/PDEL/wiki/Glossary#analysis-domain)*_. It’s expected that evolved version of the language can address additional _*[Analysis Domains](https://github.com/JGranada/PDEL/wiki/Glossary#analysis-domain)*_.
 
-## Why that name?
+## What means that name?
 
 _*[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)*_ stands for **_Performance Dependency Elucidation Language_**. As its name suggests, _*[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)*_ intention is to allow engineering teams to continuously increase their ability to understand causality and enable the forecast the field performance of _*[Engineered System](https://github.com/JGranada/PDEL/wiki/Glossary#engineered-system)*_. 
 
