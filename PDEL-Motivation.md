@@ -2,7 +2,7 @@
 This document explains the reasons behind the creation of PDEL and explains some required reconceptualization in the traditional interpretation of the Modeling and Simulation task when analyzing the future performance of  Engineered Systems. 
 
 
-# Why [PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)
+# What is the idea with [PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)
 
 _*[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)*_ refers to a set of _*[Representation Artifacts](https://github.com/JGranada/PDEL/wiki/Glossary#representation-artifact)*_ planned and assembled in the shape of a _*[Performance Forecasting Language](https://github.com/JGranada/PDEL/wiki/Glossary#performance-forecasting-language)*_, aimed to be used by _*[Engineering Organization](https://github.com/JGranada/PDEL/wiki/Glossary#engineering-organization)*_ to support the activities associated with *[Performance Forecasting](https://github.com/JGranada/PDEL/wiki/Glossary#performance-forecasting)* of *[Engineered System](https://github.com/JGranada/PDEL/wiki/Glossary#engineered-system)* throughout their complete _*[Life-Cycle](https://github.com/JGranada/PDEL/wiki/Glossary#life-cycle)*_, and covering the analysis needs from such systems from their conceptualization, development, operation, support, eventual upgrade and up to their final disposition.  
 
