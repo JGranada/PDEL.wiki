@@ -4,23 +4,32 @@ _**PDEL**_ refers globally to a set of _**Representation Artifacts**_ planned an
 
 _**PDEL**_ main goal is helping _**Engineering Organizations**_ to overcome regular restrictions happening during the decision-making instances associated to engineering, operational, logistical and related types of analysis, by providing those organizations, resources useful to develop and manage _**Knowledge Representations Instruments**_ usable corporative-wide, by multi-disciplinary teams, to discover, store, share and make operational the knowledge continuously acquired related to their _**Engineered Systems**_.
 
-# Current Scope
+## Current Scope
 
 The initial focus for PDEL has been defined to provide resources to support _**Performance Forecasting**_ of _**Engineered Systems**_ in relation to their Reliability, Availability, Maintainability, Capacity and Safety _**Analysus Domains**_. It’s expected that evolved version of the language can address additional domains.
 
-# PDEL stands for...
+## Why that name?
 
-_**PDEL**_ stands for _**Performance Dependency Elucidation Language**_. As its name suggests, _**PDEL**_ intention is to allow engineering teams to continuously increase their ability to understand causality and enable the forecast the field performance of _**Engineered Systems**_. Some required features of a modeling and simulation language to the stated intention, are provided by PDEL. Resource included in the language allow analyst to:
+_**PDEL**_ stands for _**Performance Dependency Elucidation Language**_. As its name suggests, _**PDEL**_ intention is to allow engineering teams to continuously increase their ability to understand causality and enable the forecast the field performance of _**Engineered Systems**_. 
 
-Describe the way in which output performance of a system is obtained (i.e. can be determined, projected or controlled to certain known extend) from the context, the inputs and the constitutive elements of a system including intended and unintended emergent behaviors.
+## Is such new resource actually necessary?
 
-* Allow managing different (evolutive) degrees of awareness on the causality of performance in a system.
+There are myriad of resources that currently cover the **Modeling and Simulation** of _**Engineered Systems**_, but lots of things still to be covered in the goal of assuring a continously increassing corporative capacity to manage properly all the decision-making associated to _**Engineered Systems**_, both in the development and in the  operational stages. Even when all parties share a common link, their dependency on the way the output performance of an _**Engineered Systems**_ is actually obtained, there are currently several disconects and simplifications throughout the Life-Cycle of the _**Engineered System**_ that makes complex to achieve a complette control on the _**Performance**_ obtained from the _**Engineered System**_. This lack of complette control is evidenced in the shape of unscheduled interruptions, accidents, cost-overruns and in general, loss of value. 
+
+Some specific needs that still open, and that are treated by PDEL are:
+
+* Refocus the Engineering activity as a Knowledge Discovering and Instrumentation excercise and enable a managed development of different (evolutive) degrees of awareness on the causality of performance in a system.
+
+* Extend the analysis of _**Engineered System**_ toward an approach more aware of the Context and competent to represent the effect that the variability in the operational context imposses over the _**Performance**_ obtained from _**Engineered System**_.
 
 * Assure consistency of modeling outcomes by allowing to define various levels of model formality, which is turn is achieved by defining mandatory modeling practices and by automating the corporative-wide verification of the fulfillment of such practice.
 
 * Structure and make operative a corporative-wide knowledge base in performance modeling and forecasting.
 
-* Assure competitive differential value for the modeling and engineering teams by providing them a resource to formalize and ease the use of their modeling and performance forecasting practices and by providing resources to extend and configure the PDEL language in a way consistent with their unique modeling practices. 
+* Allow for the development of a competitive differential value for the Performance Forecasting teams by providing them with resources to formalize and ease the use of their modeling and performance forecasting practices and by providing resources to extend and configure the PDEL language in a way consistent with their unique modeling practices. 
+
 * Enable the integration of real data to challenge results from previous modeling and performance forecasting exercises un a way that reality confirms or cancels performance causality hypothesis. 
-* Automate the update of modeling outcomes once new connectable-reality-reference-data is available and Support the automatic alarming for previous designs when discovered new information or new performance dependency rules mandates so. 
-* <depurar/complementar/enfocar>
+
+* Automate the update of modeling outcomes once new connectable-reality-reference-data is available and Support 
+the automatic alarming for previous designs when discovered new information or new performance dependency rules mandates so. 
+<In Development>
