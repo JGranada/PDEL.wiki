@@ -14,9 +14,11 @@ The PDEL Resources are described including.
 
 * The top level Ecosystem for Performance Forecasting.
 * A set of Resources for Elucidation.
-* A set of Resoures for Instrumentation.
+* A set of Resources for Instrumentation.
 * A set of Resources for Decision.
 * A set of Resources for Integration.
 
-A set of examples on the actual use of the resources for several 
+A set of examples on the actual use of the resources for several types of Engineered Systems. 
+
+A Complete Glossary is also provided for reference. 
  
