@@ -2,7 +2,7 @@
 
 What is PDEL
 * [Glossary](https://github.com/JGranada/PDEL/wiki/Glossary)
-* PDEL for Engineering Organizations
+* [PDEL for Engineering Organizations](https://github.com/JGranada/PDEL/wiki/PDEL-for-Engineering-Organizations)
 * [PDEL Motivation](https://github.com/JGranada/PDEL/wiki/PDEL-Motivation)
 * PDEL and Reliability, Availability and Maintainability  
 
