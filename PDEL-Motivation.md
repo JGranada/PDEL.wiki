@@ -14,7 +14,7 @@ The initial focus for [PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel
 
 ## Why that name?
 
-_*[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)*_ stands for Performance Dependency Elucidation Language. As its name suggests, _*[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)*_ intention is to allow engineering teams to continuously increase their ability to understand causality and enable the forecast the field performance of _*[Engineered System](https://github.com/JGranada/PDEL/wiki/Glossary#engineered-system)*_. 
+_*[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)*_ stands for **_Performance Dependency Elucidation Language_**. As its name suggests, _*[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)*_ intention is to allow engineering teams to continuously increase their ability to understand causality and enable the forecast the field performance of _*[Engineered System](https://github.com/JGranada/PDEL/wiki/Glossary#engineered-system)*_. 
 
 ## Is such new resource actually necessary?
 
