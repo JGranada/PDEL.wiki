@@ -6,7 +6,7 @@ This document explains the reasons behind the creation of PDEL and explains some
 
 _**[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)**_ refers to a set of _**Representation Artifacts**_ planned and assembled in the shape of a _**Performance Forecasting Language**_, aimed to be used by _**Engineering Organizations**_ to support the activities associated with **_Performance Forecasting_** of **_Engineered Systems_** throughout their complete _**Life-Cycle**_, and covering the analysis needs from such systems from their conceptualization, development, operation, support, eventual upgrade and up to their final disposition.  
 
-_**[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)**_ main goal is helping _**Engineering Organizations**_ to overcome regular restrictions happening during the decision-making instances associated to engineering, operational, logistical and related types of analysis, by providing those organizations, resources useful to develop and manage _**Knowledge Representations Instruments**_ usable corporative-wide, by multi-disciplinary teams, to discover, store, share and make operational the knowledge continuously acquired related to their _**Engineered Systems**_.
+_**[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)**_ main goal is helping _**Engineering Organizations**_ to overcome regular restrictions happening during the decision-making instances associated to engineering, operational, logistical and related types of analysis, by providing those organizations, resources useful to develop and manage _**Knowledge Representations Instruments**_ usable corporative-wide, by multi-disciplinary teams, to discover, store, share and make operational the knowledge continuously acquired related to their _**[Engineered System](https://github.com/JGranada/PDEL/wiki/Glossary#engineered-system)**_.
 
 ## Current Scope
 
@@ -14,7 +14,7 @@ The initial focus for [PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel
 
 ## Why that name?
 
-_**[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)**_ stands for _**Performance Dependency Elucidation Language**_. As its name suggests, _**[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)**_ intention is to allow engineering teams to continuously increase their ability to understand causality and enable the forecast the field performance of _**Engineered Systems**_. 
+_**[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)**_ stands for _**Performance Dependency Elucidation Language**_. As its name suggests, _**[PDEL](https://github.com/JGranada/PDEL/wiki/Glossary#pdel)**_ intention is to allow engineering teams to continuously increase their ability to understand causality and enable the forecast the field performance of _**[Engineered System](https://github.com/JGranada/PDEL/wiki/Glossary#engineered-system)**_. 
 
 ## Is such new resource actually necessary?
 
@@ -24,7 +24,7 @@ Some specific needs that still open, and that are treated by [PDEL](https://gith
 
 * Refocus the Engineering activity as a Knowledge Discovering and Instrumentation excercise and enable a managed development of different (evolutive) degrees of awareness on the causality of performance in a system.
 
-* Extend the analysis of _**Engineered System**_ toward an approach more aware of the Context and competent to represent the effect that the variability in the operational context imposses over the _**Performance**_ obtained from _**Engineered System**_.
+* Extend the analysis of _**Engineered System**_ toward an approach more aware of the Context and competent to represent the effect that the variability in the operational context imposses over the _**Performance**_ obtained from _**E[Engineered System](https://github.com/JGranada/PDEL/wiki/Glossary#engineered-system)**_.
 
 * Assure consistency of modeling outcomes by allowing to define various levels of model formality, which is turn is achieved by defining mandatory modeling practices and by automating the corporative-wide verification of the fulfillment of such practice.
 
