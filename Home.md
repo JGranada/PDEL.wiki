@@ -1,6 +1,6 @@
 # PDEL Specification
 
-This site contains the last version of the specification of [PDEL](https://github.com/JGranada/PDEL/wiki/_new#pdel).
+This site contains the last version of the specification of .
 
 The PDEL underlying Philosophy is covered by describing:
 
