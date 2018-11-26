@@ -1,6 +1,12 @@
-PDEL is an Engineered System Modeling and Simulation language aimed to overcome regular restrictions happening when using modeling and simulation as a corporative resource for performance forecasting, in the context of multidisciplinary design teams and corporative environments responsible to develop engineered systems. 
+# Why PDEL
 
-Initial focus of PDEL is to represent performance of systems associated to Reliability, Availability, Maintainability, Capacity and Safety dimensions of analysis. It’s expected that evolved version of the language can address additional analysis dimension.
+_**PDEL**_ refers globally to a set of _**Representation Artifacts**_ planned and assembled in the shape of a _**Modelling and Simulation Language**_, aimed to be used by _**Engineering Organizations**_ to support the activities associated with **_Performance Forecasting_** of **_Engineered Systems_** thoughout their complette _**Life-Cycle**_, covering the analysis needs from such systems from their conceptualizacion, development, operation, support, eventual upgrade and upto their final disposition.  
+
+_**PDEL**_ main goal is helping _**Engineering Organizations**_ to overcome regular restrictions happening during decision-making instances associated to engineering, operational, logistical and related types of analysis, by providing those organizations, resources usefull to develop and manage _**Knowledge Representations Instruments**_ usable corporative-wide, by multiu-disciplinary teams, to discover, store, share and make operational the knowledge continuoulsy acquiered related to their _**Engineered Systems**_.
+
+# Current Scope
+
+Initial focus of PDEL has been defined to prioritize the support of _**Performance**_ of _**Engineered Systems**_ associated to Reliability, Availability, Maintainability, Capacity and Safety _**Analysus Domains**_. It’s expected that evolved version of the language can address additional domains.
 
 PDEL stands for Performance Dependency Elucidation Language. As its name suggest, PDEL intention is to allow engineering teams to continuously increase their understanding in ways to forecast and determine the expected field performance of engineered systems. Some required features of a modeling and simulation language to the stated intention, are provided by PDEL. Resource included in the language allow analyst to:
 
