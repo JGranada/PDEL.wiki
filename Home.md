@@ -1,6 +1,6 @@
 # PDEL Specification
 
-This site contains the last version of the specification of .
+This site contains the last version of the specification of PDEL.
 
 The PDEL underlying Philosophy is covered by describing:
 
