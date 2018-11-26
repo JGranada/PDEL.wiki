@@ -1,6 +1,6 @@
 # Why PDEL
 
-_**PDEL**_ refers to a set of _**Representation Artifacts**_ planned and assembled in the shape of a _**Modelling and Simulation Language**_, aimed to be used by _**Engineering Organizations**_ to support the activities associated with **_Performance Forecasting_** of **_Engineered Systems_** throughout their complete _**Life-Cycle**_, and covering the analysis needs from such systems from their conceptualization, development, operation, support, eventual upgrade and up to their final disposition.  
+_**PDEL**_ refers to a set of _**Representation Artifacts**_ planned and assembled in the shape of a _**Performance Forecasting Language**_, aimed to be used by _**Engineering Organizations**_ to support the activities associated with **_Performance Forecasting_** of **_Engineered Systems_** throughout their complete _**Life-Cycle**_, and covering the analysis needs from such systems from their conceptualization, development, operation, support, eventual upgrade and up to their final disposition.  
 
 _**PDEL**_ main goal is helping _**Engineering Organizations**_ to overcome regular restrictions happening during the decision-making instances associated to engineering, operational, logistical and related types of analysis, by providing those organizations, resources useful to develop and manage _**Knowledge Representations Instruments**_ usable corporative-wide, by multi-disciplinary teams, to discover, store, share and make operational the knowledge continuously acquired related to their _**Engineered Systems**_.
 
