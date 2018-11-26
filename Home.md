@@ -1,13 +1,22 @@
-PDEL Specification
+# PDEL Specification
 
-What is PDEL
-Beginning and Foundation
-* Motivation of PDEL
-* PDEL and Reliability, Availability and Maintainability  
+This site contains the last version of the specification of PDEL.
 
-High Level of PDEL
-* PDEL at a Corporative Level
-* Main Process in PDEL
-* Performance Forecasting Ecosystem
+The PDEL underlying Philosophy is covered by describing:
 
-Glossary
+* The reason for PDEL.
+* The rationale behind PDEL.
+* The value that Engineering Organizations can get from PDEL.
+* The proposed corporative-wide deployment of PDEL in an Engineering Organization.
+* The core analysis processes of PDEL with their associated resources. 
+
+The PDEL Resources are described including.
+
+* The top level Ecosystem for Performance Forecasting.
+* A set of Resources for Elucidation.
+* A set of Resoures for Instrumentation.
+* A set of Resources for Decision.
+* A set of Resources for Integration.
+
+A set of examples on the actual use of the resources for several 
+ 
