@@ -10,7 +10,7 @@ _**PDEL**_ main goal is helping _**Engineering Organizations**_ to overcome regu
 
 ## Current Scope
 
-The initial focus for PDEL has been defined to provide resources to support _**Performance Forecasting**_ of _**Engineered Systems**_ in relation to their Reliability, Availability, Maintainability, Capacity and Safety _**Analysus Domains**_. It’s expected that evolved version of the language can address additional domains.
+The initial focus for PDEL has been defined to provide resources to support _**Performance Forecasting**_ of _**Engineered Systems**_ in relation to their Reliability, Availability, Maintainability, Capacity and Safety _**Analysis Domains**_. It’s expected that evolved version of the language can address additional domains.
 
 ## Why that name?
 
