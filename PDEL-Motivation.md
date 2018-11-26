@@ -1,3 +1,7 @@
+## Documento Context
+This document explains the reasons behind the creation of PDEL and explains some required reconceptualization in the traditional interpretation of the Modeling and Simulation task when analyzing the future performance of  Engineered Systems. 
+
+
 # Why PDEL
 
 _**PDEL**_ refers to a set of _**Representation Artifacts**_ planned and assembled in the shape of a _**Performance Forecasting Language**_, aimed to be used by _**Engineering Organizations**_ to support the activities associated with **_Performance Forecasting_** of **_Engineered Systems_** throughout their complete _**Life-Cycle**_, and covering the analysis needs from such systems from their conceptualization, development, operation, support, eventual upgrade and up to their final disposition.  
@@ -28,8 +32,7 @@ Some specific needs that still open, and that are treated by PDEL are:
 
 * Allow for the development of a competitive differential value for the Performance Forecasting teams by providing them with resources to formalize and ease the use of their modeling and performance forecasting practices and by providing resources to extend and configure the PDEL language in a way consistent with their unique modeling practices. 
 
-* Enable the integration of real data to challenge results from previous modeling and performance forecasting exercises un a way that reality confirms or cancels performance causality hypothesis. 
+* Enable the integration of real data to challenge results from the previous modeling and performance forecasting exercises in a way that reality confirms or cancels performance causality hypothesis. 
 
-* Automate the update of modeling outcomes once new connectable-reality-reference-data is available and Support 
-the automatic alarming for previous designs when discovered new information or new performance dependency rules mandates so. 
+* Automate the update of modeling outcomes once new connectable-reality-reference-data is available and Support the automatic alarming for previous designs when discovered new information or new performance dependency rules mandates so. 
 <In Development>
