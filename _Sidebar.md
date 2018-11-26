@@ -8,7 +8,7 @@ What is PDEL
 
 High Level of PDEL
 * PDEL at a Corporative Level
-* Main Process in PDEL
+* Main Performance Forecasting Capacity Processes
 * Performance Forecasting Ecosystem
 
 Glossary
