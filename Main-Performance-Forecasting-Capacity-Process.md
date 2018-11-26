@@ -4,6 +4,6 @@ This Document explains the top level processes proposed by PDEL to instrument a 
 
 # Main Performance Forecasting Capacity Processes
 
-Next Figure illustrates the Top Level Processes proposed by PDEL to achieving a continuously growing Performance Forecasting Capacity in an Engineering Organization. 
+Next Figure illustrates the Top Level Processes proposed by PDEL to achieving a continuously growing *[Performance Forecasting Capacity](https://github.com/JGranada/PDEL/wiki/Glossary#performance-forecasting-capacity)* in an Engineering Organization. 
 
 ![Top Level Performance Forecasting Processes](https://github.com/JGranada/PDEL/blob/master/PDEL_TopPFProcess.png)
