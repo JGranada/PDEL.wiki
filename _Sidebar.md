@@ -1,7 +1,7 @@
 [PDEL Specification](https://github.com/JGranada/PDEL/wiki)
 
 What is PDEL
-* Glossary
+* [Glossary](https://github.com/JGranada/PDEL/wiki/Glossary)
 * [PDEL Motivation](https://github.com/JGranada/PDEL/wiki/PDEL-Motivation)
 * PDEL and Reliability, Availability and Maintainability  
 
