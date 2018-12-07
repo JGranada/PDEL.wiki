@@ -43,3 +43,6 @@ Performande Dependency Elucidation Language
 
 ## Representation Artifact
 Definition
+
+## UoKI: Universe of Known Interactions
+Definition
