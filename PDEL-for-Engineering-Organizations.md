@@ -22,7 +22,7 @@ According to the definitions proposed for PDEL, the Performance Forecasting Capa
 * How much knowledge has been already collected in a structured manner, regarding such type of Engineered System and the performance figures of interest, in a way that such knowledge is possible to be used agilely in a decision-making scenario.
 * How effective are the instruments in place to develop new knowledge regarding such type of Engineered System, and the performance figures of interest, in a way that such knowledge is possible to be used agilely in a decision-making scenario.  
 
-The second activity is referred to as the Elucidation Process and produces the inputs of the first one, which is called Instrumentation Process.
+The second activity is referred to as the Elucidation Process and produces the inputs of the first one, which is called Instrumentation Process. Both processes are part of the [Main Performance Forecasting Capacity Processes](https://github.com/JGranada/PDEL/wiki/Main-Performance-Forecasting-Capacity-Process)
 
 ### 1.4.1. Elucidation
  
